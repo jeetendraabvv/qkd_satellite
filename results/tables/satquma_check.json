@@ -1,0 +1,638 @@
+{
+ "summary": {
+  "max_abs_diff_bits_with_same_clipping": 0.9731308221817017,
+  "points": 85,
+  "both_positive": 54,
+  "positive_in_one_code_only": 0,
+  "rel_diff_median": -8.799847345253298e-08,
+  "rel_diff_min": -2.1793245615797652e-05,
+  "rel_diff_max": 0.013714637718065692,
+  "rel_diff_large_blocks_max_abs": 0.006988548092813129,
+  "threshold_pulses": {
+   "20": {
+    "ours": 115233655.86219183,
+    "satquma": 115232608.07443473
+   },
+   "25": {
+    "ours": 380423098.5495842,
+    "satquma": 380419332.2815575
+   },
+   "30": {
+    "ours": 1391959800.6335552,
+    "satquma": 1391942897.2069542
+   },
+   "35": {
+    "ours": 8525633926.853926,
+    "satquma": 8525510048.998717
+   },
+   "40": {
+    "ours": 259017218768.99597,
+    "satquma": 259016515353.28006
+   }
+  },
+  "threshold_ratio_ours_over_satquma": {
+   "20": 1.0000090928060608,
+   "25": 1.0000099003066014,
+   "30": 1.0000121437643992,
+   "35": 1.0000145302573684,
+   "40": 1.000002715717625
+  }
+ },
+ "rows": [
+  {
+   "loss_db": 20,
+   "log10_pulses": 8.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 8.25,
+   "ours": 43277.0,
+   "satquma": 43277.26905964633,
+   "satquma_clipped": 43277.26905964633
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 8.5,
+   "ours": 122610.0,
+   "satquma": 122610.029187906,
+   "satquma_clipped": 122610.029187906
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 8.75,
+   "ours": 266847.0,
+   "satquma": 266847.1384333643,
+   "satquma_clipped": 266847.1384333643
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 9.0,
+   "ours": 533837.0,
+   "satquma": 533837.2335331304,
+   "satquma_clipped": 533837.2335331304
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 9.25,
+   "ours": 1024658.0,
+   "satquma": 1024658.0705242963,
+   "satquma_clipped": 1024658.0705242963
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 9.5,
+   "ours": 1919773.0,
+   "satquma": 1919773.7728739681,
+   "satquma_clipped": 1919773.7728739681
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 9.75,
+   "ours": 3541751.0,
+   "satquma": 3541751.682426939,
+   "satquma_clipped": 3541751.682426939
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 10.0,
+   "ours": 6511934.0,
+   "satquma": 6466635.271672279,
+   "satquma_clipped": 6511934.000584429
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 10.25,
+   "ours": 11882885.0,
+   "satquma": 11722120.365894202,
+   "satquma_clipped": 11882885.400398877
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 10.5,
+   "ours": 21532087.0,
+   "satquma": 21382653.29906752,
+   "satquma_clipped": 21532087.705574397
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 10.75,
+   "ours": 38822015.0,
+   "satquma": 38773684.68860668,
+   "satquma_clipped": 38822015.028857276
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 11.0,
+   "ours": 69950029.0,
+   "satquma": 69950029.88196895,
+   "satquma_clipped": 69950029.88196895
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 11.25,
+   "ours": 125724163.0,
+   "satquma": 125724163.81316131,
+   "satquma_clipped": 125724163.81316131
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 11.5,
+   "ours": 225372206.0,
+   "satquma": 225372206.97313082,
+   "satquma_clipped": 225372206.97313082
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 11.75,
+   "ours": 403338181.0,
+   "satquma": 403338181.8694412,
+   "satquma_clipped": 403338181.8694412
+  },
+  {
+   "loss_db": 20,
+   "log10_pulses": 12.0,
+   "ours": 720666932.0,
+   "satquma": 720666932.106651,
+   "satquma_clipped": 720666932.106651
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 8.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 8.25,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 8.5,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 8.75,
+   "ours": 37361.0,
+   "satquma": 37361.720686396504,
+   "satquma_clipped": 37361.720686396504
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 9.0,
+   "ours": 113229.0,
+   "satquma": 113229.95223141435,
+   "satquma_clipped": 113229.95223141435
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 9.25,
+   "ours": 251126.0,
+   "satquma": 251126.06792313932,
+   "satquma_clipped": 251126.06792313932
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 9.5,
+   "ours": 506861.0,
+   "satquma": 506861.24629012373,
+   "satquma_clipped": 506861.24629012373
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 9.75,
+   "ours": 977794.0,
+   "satquma": 977794.7120674778,
+   "satquma_clipped": 977794.7120674778
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 10.0,
+   "ours": 1837761.0,
+   "satquma": 1837761.165148519,
+   "satquma_clipped": 1837761.165148519
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 10.25,
+   "ours": 3397547.0,
+   "satquma": 3397547.2825515093,
+   "satquma_clipped": 3397547.2825515093
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 10.5,
+   "ours": 6212269.0,
+   "satquma": 6212269.169550302,
+   "satquma_clipped": 6212269.169550302
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 10.75,
+   "ours": 11381568.0,
+   "satquma": 11381568.74407553,
+   "satquma_clipped": 11381568.74407553
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 11.0,
+   "ours": 20821112.0,
+   "satquma": 20821112.283965718,
+   "satquma_clipped": 20821112.283965718
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 11.25,
+   "ours": 37853465.0,
+   "satquma": 37853465.85212499,
+   "satquma_clipped": 37853465.85212499
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 11.5,
+   "ours": 68418600.0,
+   "satquma": 68418600.59670174,
+   "satquma_clipped": 68418600.59670174
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 11.75,
+   "ours": 123141870.0,
+   "satquma": 123141870.2392472,
+   "satquma_clipped": 123141870.2392472
+  },
+  {
+   "loss_db": 25,
+   "log10_pulses": 12.0,
+   "ours": 220950803.0,
+   "satquma": 220950803.36000574,
+   "satquma_clipped": 220950803.36000574
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 8.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 8.25,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 8.5,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 8.75,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 9.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 9.25,
+   "ours": 20541.0,
+   "satquma": 20541.110043607074,
+   "satquma_clipped": 20541.110043607074
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 9.5,
+   "ours": 86077.0,
+   "satquma": 86077.13630853134,
+   "satquma_clipped": 86077.13630853134
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 9.75,
+   "ours": 205305.0,
+   "satquma": 205305.74096748803,
+   "satquma_clipped": 205305.74096748803
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 10.0,
+   "ours": 427936.0,
+   "satquma": 427936.58262943896,
+   "satquma_clipped": 427936.58262943896
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 10.25,
+   "ours": 840346.0,
+   "satquma": 840346.4818403097,
+   "satquma_clipped": 840346.4818403097
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 10.5,
+   "ours": 1598610.0,
+   "satquma": 1598610.5344681991,
+   "satquma_clipped": 1598610.5344681991
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 10.75,
+   "ours": 2995535.0,
+   "satquma": 2995535.8581133545,
+   "satquma_clipped": 2995535.8581133545
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 11.0,
+   "ours": 5668267.0,
+   "satquma": 5668267.256188321,
+   "satquma_clipped": 5668267.256188321
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 11.25,
+   "ours": 10571880.0,
+   "satquma": 10571880.237403003,
+   "satquma_clipped": 10571880.237403003
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 11.5,
+   "ours": 19458033.0,
+   "satquma": 19458033.275811136,
+   "satquma_clipped": 19458033.275811136
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 11.75,
+   "ours": 35480653.0,
+   "satquma": 35480653.97250275,
+   "satquma_clipped": 35480653.97250275
+  },
+  {
+   "loss_db": 30,
+   "log10_pulses": 12.0,
+   "ours": 64267874.0,
+   "satquma": 64267874.14305726,
+   "satquma_clipped": 64267874.14305726
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 8.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 8.25,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 8.5,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 8.75,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 9.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 9.25,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 9.5,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 9.75,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 10.0,
+   "ours": 12372.0,
+   "satquma": 12372.269631910913,
+   "satquma_clipped": 12372.269631910913
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 10.25,
+   "ours": 85327.0,
+   "satquma": 85327.95712397461,
+   "satquma_clipped": 85327.95712397461
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 10.5,
+   "ours": 228242.0,
+   "satquma": 228242.34800169806,
+   "satquma_clipped": 228242.34800169806
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 10.75,
+   "ours": 502676.0,
+   "satquma": 502676.5300218086,
+   "satquma_clipped": 502676.5300218086
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 11.0,
+   "ours": 1092243.0,
+   "satquma": 1092243.408673593,
+   "satquma_clipped": 1092243.408673593
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 11.25,
+   "ours": 2252532.0,
+   "satquma": 2252532.1940172976,
+   "satquma_clipped": 2252532.1940172976
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 11.5,
+   "ours": 4420125.0,
+   "satquma": 4420125.136613883,
+   "satquma_clipped": 4420125.136613883
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 11.75,
+   "ours": 8414671.0,
+   "satquma": 8414671.109211685,
+   "satquma_clipped": 8414671.109211685
+  },
+  {
+   "loss_db": 35,
+   "log10_pulses": 12.0,
+   "ours": 15705530.0,
+   "satquma": 15705530.267859709,
+   "satquma_clipped": 15705530.267859709
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 8.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 8.25,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 8.5,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 8.75,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 9.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 9.25,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 9.5,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 9.75,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 10.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 10.25,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 10.5,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 10.75,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 11.0,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 11.25,
+   "ours": 0.0,
+   "satquma": 0.0,
+   "satquma_clipped": 0.0
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 11.5,
+   "ours": 85572.0,
+   "satquma": 85572.30390073777,
+   "satquma_clipped": 85572.30390073777
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 11.75,
+   "ours": 517669.0,
+   "satquma": 517669.20922971517,
+   "satquma_clipped": 517669.20922971517
+  },
+  {
+   "loss_db": 40,
+   "log10_pulses": 12.0,
+   "ours": 1413136.0,
+   "satquma": 1413136.693248446,
+   "satquma_clipped": 1413136.693248446
+  }
+ ]
+}

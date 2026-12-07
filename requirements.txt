@@ -1,0 +1,13 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+skyfield>=1.49
+gymnasium>=0.29
+stable-baselines3[extra]>=2.3
+torch>=2.2
+xarray>=2024.1
+netCDF4>=1.6
+cdsapi>=0.7
+tqdm
+pytest

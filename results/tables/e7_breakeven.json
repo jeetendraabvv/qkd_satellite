@@ -1,0 +1,212 @@
+{
+ "0.25": {
+  "setup": {
+   "network": "india",
+   "split": "test",
+   "month": 1,
+   "weather": "era5",
+   "slew": 0.25,
+   "mask": 20.0,
+   "night_only": true,
+   "alt_km": 500.0,
+   "ltan_h": 12.0,
+   "episode_hours": 24.0,
+   "forecast_lag_s": 3600.0,
+   "forecast_noise": 0.15,
+   "inter_regional": 0.0,
+   "aperture_m": null,
+   "observe_block_state": true,
+   "observe_forecast": true,
+   "shaping_beta": 0.3,
+   "dt_s": 5.0
+  },
+  "all": {
+   "decisions": 6266,
+   "agreement": 0.9340887328439196,
+   "rule_switches_wrongly": 0.04723906798595595,
+   "rule_stays_wrongly": 0.01867219917012448,
+   "numerical_switch_fraction": 0.03878072135333546,
+   "mean_key_lost_by_rule": 0.02562550741123256
+  },
+  "candidate_better_now": {
+   "decisions": 3133,
+   "agreement": 0.8803064155761251,
+   "rule_switches_wrongly": 0.0944781359719119,
+   "rule_stays_wrongly": 0.025215448451962975,
+   "numerical_switch_fraction": 0.06543249281838494,
+   "mean_key_lost_by_rule": 0.05013440676993494
+  },
+  "candidate_worse_now_but_rising": {
+   "decisions": 1656,
+   "agreement": 0.9770531400966184,
+   "rule_switches_wrongly": 0.0,
+   "rule_stays_wrongly": 0.022946859903381644,
+   "numerical_switch_fraction": 0.022946859903381644,
+   "mean_key_lost_by_rule": 0.0021125199447929164
+  },
+  "candidate_worse_now_and_setting": {
+   "decisions": 1477,
+   "agreement": 1.0,
+   "rule_switches_wrongly": 0.0,
+   "rule_stays_wrongly": 0.0,
+   "numerical_switch_fraction": 0.0,
+   "mean_key_lost_by_rule": 0.0
+  },
+  "candidate_better_now_and_rising": {
+   "decisions": 1490,
+   "agreement": 0.7697986577181208,
+   "rule_switches_wrongly": 0.19395973154362417,
+   "rule_stays_wrongly": 0.036241610738255034,
+   "numerical_switch_fraction": 0.11677852348993288,
+   "mean_key_lost_by_rule": 0.09933173281365275
+  },
+  "candidate_better_now_but_setting": {
+   "decisions": 1643,
+   "agreement": 0.9805234327449787,
+   "rule_switches_wrongly": 0.00426049908703591,
+   "rule_stays_wrongly": 0.015216068167985392,
+   "numerical_switch_fraction": 0.018867924528301886,
+   "mean_key_lost_by_rule": 0.005518450710811678
+  }
+ },
+ "1.0": {
+  "setup": {
+   "network": "india",
+   "split": "test",
+   "month": 1,
+   "weather": "era5",
+   "slew": 1.0,
+   "mask": 20.0,
+   "night_only": true,
+   "alt_km": 500.0,
+   "ltan_h": 12.0,
+   "episode_hours": 24.0,
+   "forecast_lag_s": 3600.0,
+   "forecast_noise": 0.15,
+   "inter_regional": 0.0,
+   "aperture_m": null,
+   "observe_block_state": true,
+   "observe_forecast": true,
+   "shaping_beta": 0.3,
+   "dt_s": 5.0
+  },
+  "all": {
+   "decisions": 6266,
+   "agreement": 0.6808171082030003,
+   "rule_switches_wrongly": 0.11666134695180339,
+   "rule_stays_wrongly": 0.2025215448451963,
+   "numerical_switch_fraction": 0.26651771465049473,
+   "mean_key_lost_by_rule": 0.16961673468109517
+  },
+  "candidate_better_now": {
+   "decisions": 3133,
+   "agreement": 0.5142036386849664,
+   "rule_switches_wrongly": 0.23332269390360677,
+   "rule_stays_wrongly": 0.25247366741142674,
+   "numerical_switch_fraction": 0.3804660070220236,
+   "mean_key_lost_by_rule": 0.26525678629615085
+  },
+  "candidate_worse_now_but_rising": {
+   "decisions": 1656,
+   "agreement": 0.7131642512077294,
+   "rule_switches_wrongly": 0.0,
+   "rule_stays_wrongly": 0.28683574879227053,
+   "numerical_switch_fraction": 0.28683574879227053,
+   "mean_key_lost_by_rule": 0.13954810688121286
+  },
+  "candidate_worse_now_and_setting": {
+   "decisions": 1477,
+   "agreement": 0.997968855788761,
+   "rule_switches_wrongly": 0.0,
+   "rule_stays_wrongly": 0.002031144211238998,
+   "numerical_switch_fraction": 0.002031144211238998,
+   "mean_key_lost_by_rule": 0.0004585531825410005
+  },
+  "candidate_better_now_and_rising": {
+   "decisions": 1490,
+   "agreement": 0.3476510067114094,
+   "rule_switches_wrongly": 0.32818791946308723,
+   "rule_stays_wrongly": 0.32416107382550335,
+   "numerical_switch_fraction": 0.5234899328859061,
+   "mean_key_lost_by_rule": 0.35865093000911724
+  },
+  "candidate_better_now_but_setting": {
+   "decisions": 1643,
+   "agreement": 0.6652465003043213,
+   "rule_switches_wrongly": 0.1472915398660986,
+   "rule_stays_wrongly": 0.18746195982958003,
+   "numerical_switch_fraction": 0.2507608034083993,
+   "mean_key_lost_by_rule": 0.18055972352541444
+  }
+ },
+ "5.0": {
+  "setup": {
+   "network": "india",
+   "split": "test",
+   "month": 1,
+   "weather": "era5",
+   "slew": 5.0,
+   "mask": 20.0,
+   "night_only": true,
+   "alt_km": 500.0,
+   "ltan_h": 12.0,
+   "episode_hours": 24.0,
+   "forecast_lag_s": 3600.0,
+   "forecast_noise": 0.15,
+   "inter_regional": 0.0,
+   "aperture_m": null,
+   "observe_block_state": true,
+   "observe_forecast": true,
+   "shaping_beta": 0.3,
+   "dt_s": 5.0
+  },
+  "all": {
+   "decisions": 6266,
+   "agreement": 0.6136291094797319,
+   "rule_switches_wrongly": 0.15113309926587934,
+   "rule_stays_wrongly": 0.23523779125438876,
+   "numerical_switch_fraction": 0.4002553463134376,
+   "mean_key_lost_by_rule": 0.20428223787822342
+  },
+  "candidate_better_now": {
+   "decisions": 3133,
+   "agreement": 0.4746249601021385,
+   "rule_switches_wrongly": 0.3022661985317587,
+   "rule_stays_wrongly": 0.2231088413661028,
+   "numerical_switch_fraction": 0.5531439514842005,
+   "mean_key_lost_by_rule": 0.29556930322998426
+  },
+  "candidate_worse_now_but_rising": {
+   "decisions": 1656,
+   "agreement": 0.5428743961352657,
+   "rule_switches_wrongly": 0.0,
+   "rule_stays_wrongly": 0.4571256038647343,
+   "numerical_switch_fraction": 0.4571256038647343,
+   "mean_key_lost_by_rule": 0.21208317601180898
+  },
+  "candidate_worse_now_and_setting": {
+   "decisions": 1477,
+   "agreement": 0.987813134732566,
+   "rule_switches_wrongly": 0.0,
+   "rule_stays_wrongly": 0.012186865267433988,
+   "numerical_switch_fraction": 0.012186865267433988,
+   "mean_key_lost_by_rule": 0.0018985349017275805
+  },
+  "candidate_better_now_and_rising": {
+   "decisions": 1490,
+   "agreement": 0.4557046979865772,
+   "rule_switches_wrongly": 0.3167785234899329,
+   "rule_stays_wrongly": 0.22751677852348992,
+   "numerical_switch_fraction": 0.6570469798657718,
+   "mean_key_lost_by_rule": 0.29154305253201457
+  },
+  "candidate_better_now_but_setting": {
+   "decisions": 1643,
+   "agreement": 0.4917833231892879,
+   "rule_switches_wrongly": 0.28910529519172246,
+   "rule_stays_wrongly": 0.21911138161898966,
+   "numerical_switch_fraction": 0.45891661594643945,
+   "mean_key_lost_by_rule": 0.2992206200528539
+  }
+ }
+}
